@@ -42,5 +42,5 @@ Users and events also have a many-to-many attendance relationship, which goes th
 
 ## Links
 
-- ERD: ADD_ERD_LINK
+- ERD: https://drive.google.com/file/d/1dxysNVTNNQYsgVumTB4BeysVvQ_ACIhs/view?usp=sharing
 - Viva video: ADD_VIDEO_LINK
