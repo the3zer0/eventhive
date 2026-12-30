@@ -4,7 +4,6 @@ EventHive is a PostgreSQL database for an event booking platform. Organizers pub
 
 ## Files
 
-- `schema.sql`: creates the three tables, their constraints and the `updated_at` triggers
 - `queries.sql`: the four report queries
 
 ## Tables
